@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MD Tours & Travels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body { background-color: #f0f8ff; color: #333; line-height: 1.6; }
+
+    /* Header */
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 { font-size: 2em; margin-bottom: 5px; }
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+    header nav a:hover { text-decoration: underline; }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+    .hero h2 { font-size: 3em; }
+
+    /* Booking Form */
+    .booking {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+    .booking h3 { text-align: center; margin-bottom: 20px; color: #0077b6; }
+    .booking form { display: grid; gap: 15px; }
+    .booking input, .booking select, .booking button {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+    }
+    .booking button {
+      background-color: #0077b6;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    .booking button:hover { background-color: #005f87; }
+
+    /* Packages Section */
+    .packages {
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .package {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .package:hover { transform: translateY(-5px); }
+    .package img { width: 100%; height: 200px; object-fit: cover; }
+    .package-content { padding: 20px; }
+    .package-content h4 { color: #0077b6; margin-bottom: 10px; }
+    .package-content p { font-size: 0.95em; }
+
+    /* Footer */
+    footer {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 2em; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>MD Tours & Travels</h1>
+    <nav>
+      <a href="#booking">Book Now</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Explore the World with Us</h2>
+  </section>
+
+  <!-- Booking Form -->
+  <section class="booking" id="booking">
+    <h3>Book Your Trip</h3>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required pattern="[0-9]{10}">
+      <input type="date" id="date" required>
+      <select id="destination" required>
+        <option value="">Select Destination</option>
+        <option value="goa">Goa</option>
+        <option value="kerala">Kerala</option>
+        <option value="rajasthan">Rajasthan</option>
+        <option value="himachal">Himachal Pradesh</option>
+      </select>
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <!-- Packages -->
+  <section class="packages" id="packages">
+    <div class="package">
+      <img src="https://images.unsplash.com/photo-1526779259212-5f5f3a8467b1" alt="Goa Beach">
+      <div class="package-content">
+        <h4>Goa Beach Trip</h4>
+        <p>Enjoy the sun, sand, and sea with our 5-day Goa package including hotel and sightseeing.</p>
+      </div>
+    </div>
+    <div class="package">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Kerala">
+      <div class="package-content">
+        <h4>Kerala Backwaters</h4>
+        <p>Experience the serene backwaters of Kerala with houseboat stay and cultural tours.</p>
+      </div>
+    </div>
+    <div class="package">
+      <img src="https://images.unsplash.com/photo-1565120130281-89a3f3a2e5ee" alt="Rajasthan">
+      <div class="package-content">
+        <h4>Rajasthan Adventure</h4>
+        <p>Explore palaces, forts, and desert adventures in the royal state of Rajasthan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>© 2025 MD Tours & Travels | Contact: 8015615002</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    const form = document.getElementById('bookingForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const date = document.getElementById('date').value;
+      const destination = document.getElementById('destination').value;
+
+      if(!name || !email || !phone || !date || !destination){
+        alert('Please fill in all fields correctly.');
+        return;
+      }
+
+      alert(`Thank you, ${name}! Your trip to ${destination} on ${date} is booked successfully.`);
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
